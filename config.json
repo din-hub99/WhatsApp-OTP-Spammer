@@ -1,0 +1,7 @@
+{
+    "default_delay_min": 3,
+    "default_delay_max": 10,
+    "threads": 5,
+    "timeout": 30,
+    "retry_count": 3
+}
